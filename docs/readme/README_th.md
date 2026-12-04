@@ -101,7 +101,7 @@ npx rea-agents setup
 ตรวจสอบไดเรกทอรีแอป JavaScript/Electron ที่แตกไฟล์แล้ว หรือไฟล์ ASAR:
 
 ```bash
-npx -y rea-agents@latest analyze-javascript-application /absolute/path/to/app --json
+npx -y rea-agents@7.0.0 analyze-javascript-application /absolute/path/to/app --json
 ```
 
 ผลลัพธ์ประกอบด้วยโมดูล การนำเข้า ขอบเขตของ Electron และหลักฐาน แทนที่พาธด้วยเป้าหมายของคุณ เช่น `"D:/apps/example"` บน Windows
@@ -128,7 +128,7 @@ rea update
 หากใช้ `npx` ให้อัปเดตการตั้งค่าเอเจนต์ด้วย:
 
 ```bash
-npx rea-agents@latest setup
+npx rea-agents@7.0.0 setup
 ```
 
 [อัปเดตและถอนการติดตั้ง](../getting-started/installation.md#diagnose-update-and-remove)
@@ -250,7 +250,7 @@ rea update
 สำหรับการตั้งค่าเอเจนต์ผ่าน `npx`:
 
 ```bash
-npx rea-agents@latest setup
+npx rea-agents@7.0.0 setup
 ```
 
 หากใช้เอเจนต์ ให้ทำ[การปรับปรุงการตั้งค่า](#อัปเดต-rea) ให้เสร็จแล้วเริ่มเอเจนต์ใหม่ ลองงานเดิมอีกครั้ง หากยังพบปัญหา ให้[เปิด issue](https://github.com/morluto/rea/issues) พร้อมระบุรุ่น REA ประเภทเป้าหมาย ขั้นตอนทำให้เกิดปัญหา และข้อความข้อผิดพลาด

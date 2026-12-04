@@ -101,7 +101,7 @@ Zastąp Notes wybraną aplikacją i wskaż funkcję, którą chcesz zrozumieć.
 Przeanalizuj rozpakowany katalog aplikacji JavaScript/Electron lub archiwum ASAR:
 
 ```bash
-npx -y rea-agents@latest analyze-javascript-application /absolute/path/to/app --json
+npx -y rea-agents@7.0.0 analyze-javascript-application /absolute/path/to/app --json
 ```
 
 Wynik obejmuje moduły, importy, granice komponentów Electron oraz dowody. Zastąp ścieżkę ścieżką do swojego celu, na przykład `"D:/apps/example"` w systemie Windows.
@@ -128,7 +128,7 @@ rea update
 Jeśli używasz `npx`, zaktualizuj konfigurację agenta poleceniem:
 
 ```bash
-npx rea-agents@latest setup
+npx rea-agents@7.0.0 setup
 ```
 
 [Aktualizacja i odinstalowanie](../getting-started/installation.md#diagnose-update-and-remove)
@@ -250,7 +250,7 @@ rea update
 Dla konfiguracji agenta przez `npx`:
 
 ```bash
-npx rea-agents@latest setup
+npx rea-agents@7.0.0 setup
 ```
 
 Jeśli używasz agenta, wykonaj [odświeżenie konfiguracji](#zaktualizuj-rea) i uruchom go ponownie. Ponów tę samą operację. Jeśli problem pozostaje, [otwórz zgłoszenie](https://github.com/morluto/rea/issues), podając wersję REA, typ celu analizy, kroki odtworzenia problemu i komunikaty błędu.

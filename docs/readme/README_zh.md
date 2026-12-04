@@ -101,7 +101,7 @@ npx rea-agents setup
 检查已解包的 JavaScript/Electron 应用目录或 ASAR 文件：
 
 ```bash
-npx -y rea-agents@latest analyze-javascript-application /absolute/path/to/app --json
+npx -y rea-agents@7.0.0 analyze-javascript-application /absolute/path/to/app --json
 ```
 
 结果包含模块、导入、Electron 边界及相关证据。将路径替换为你的目标路径，例如 Windows 上的 `"D:/apps/example"`。
@@ -128,7 +128,7 @@ rea update
 如果使用 `npx`，通过以下命令更新智能体设置：
 
 ```bash
-npx rea-agents@latest setup
+npx rea-agents@7.0.0 setup
 ```
 
 [更新与卸载](../getting-started/installation.md#diagnose-update-and-remove)
@@ -252,7 +252,7 @@ rea update
 通过 `npx` 设置智能体时使用：
 
 ```bash
-npx rea-agents@latest setup
+npx rea-agents@7.0.0 setup
 ```
 
 如果正在使用智能体，请完成[设置更新](#更新-rea)并重启智能体。重试同一任务。如果问题仍然存在，请[提交 issue](https://github.com/morluto/rea/issues)，附上 REA 版本、目标类型、复现步骤和错误输出。

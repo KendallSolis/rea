@@ -27,7 +27,7 @@ and runtime, and clearing either makes startup fail without resolving another
 package from the client's project. Setup refreshes a registration of another
 installed `rea-agents` package. If npm removes the `_npx` cache entry setup
 saved, doctor reports that launcher as owned but stale and
-`npx rea-agents@latest setup` repairs it; other missing or unidentified
+`npx rea-agents@7.0.0 setup` repairs it; other missing or unidentified
 launchers remain untouched. See
 [installation and recovery](installation.md#package-runners-and-global-installation).
 
@@ -115,7 +115,7 @@ whose deadline REA knows, setup writes that recommendation into the `rea` entry
 when the client's current deadline is shorter, up to the client's maximum. Setup
 never lowers a longer deadline you chose. Doctor reports the registration as
 needing a refresh while the deadline is shorter, names both numbers, and says
-which setting setup writes. Run `npx rea-agents@latest setup`, or ask your agent
+which setting setup writes. Run `npx rea-agents@7.0.0 setup`, or ask your agent
 to run it, then restart the client.
 
 | Client                       | Setting REA writes                                  | Client default      |

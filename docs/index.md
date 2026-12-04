@@ -38,7 +38,7 @@ JavaScript analysis needs no native analysis engine.
 For a first result from an extracted JavaScript application or ASAR:
 
 ```bash
-npx -y rea-agents@latest analyze-javascript-application /absolute/path/to/app --json
+npx -y rea-agents@7.0.0 analyze-javascript-application /absolute/path/to/app --json
 ```
 
 See [installation and setup](getting-started/installation.md) for requirements and configuration.

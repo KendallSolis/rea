@@ -436,7 +436,7 @@ describe("update failures and version boundaries", () => {
     expect(result).toHaveProperty(
       "remediation",
       expect.stringContaining(
-        "If you set up REA with npx, run npx rea-agents@latest setup",
+        "If you set up REA with npx, run npx rea-agents@7.0.0 setup",
       ),
     );
     expect(host.installedVersions).toEqual([]);

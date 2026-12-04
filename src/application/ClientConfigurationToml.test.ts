@@ -62,7 +62,7 @@ describe("serializeCodexConfiguration", () => {
       model: "o3",
       mcp_servers: {
         "rea.env": { command: "other" },
-        [KEY]: { command: "npx", args: ["-y", "rea-agents@latest", "mcp"] },
+        [KEY]: { command: "npx", args: ["-y", "rea-agents@7.0.0", "mcp"] },
         other: { command: "keep-me" },
       },
     };

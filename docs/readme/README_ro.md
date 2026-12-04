@@ -106,7 +106,7 @@ construiește o funcționalitate similară pentru proiectul meu.
 Inspectează directorul extras al unei aplicații JavaScript/Electron sau o arhivă ASAR:
 
 ```bash
-npx -y rea-agents@latest analyze-javascript-application /absolute/path/to/app --json
+npx -y rea-agents@7.0.0 analyze-javascript-application /absolute/path/to/app --json
 ```
 
 Rezultatul include modulele, importurile, delimitările dintre componentele Electron
@@ -137,7 +137,7 @@ rea update
 Dacă folosești `npx`, actualizează configurarea agentului cu:
 
 ```bash
-npx rea-agents@latest setup
+npx rea-agents@7.0.0 setup
 ```
 
 [Actualizare și dezinstalare](../getting-started/installation.md#diagnose-update-and-remove)
@@ -288,7 +288,7 @@ rea update
 Pentru configurarea agentului prin `npx`:
 
 ```bash
-npx rea-agents@latest setup
+npx rea-agents@7.0.0 setup
 ```
 
 Dacă folosești un agent, finalizează [actualizarea configurării](#actualizează-rea)

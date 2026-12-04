@@ -24,7 +24,7 @@ select a project-local executable before REA starts; see
 This does not change agent registrations:
 
 ```bash
-npx rea-agents@latest inspect-artifact /absolute/path/to/archive.zip --json
+npx rea-agents@7.0.0 inspect-artifact /absolute/path/to/archive.zip --json
 ```
 
 This reads the selected artifact without configuring an MCP client. npm may
@@ -57,7 +57,7 @@ During package resolution, npm may print a deprecation warning for `prebuild-ins
 from transitive native dependencies (such as Frida). This warning originates from
 the upstream dependency tree and does not affect REA or indicate setup failure.
 
-For the latest published release, use `npx rea-agents@latest setup`.
+For the latest published release, use `npx rea-agents@7.0.0 setup`.
 [Package-runner and global-installation options](#package-runners-and-global-installation)
 cover explicit versions, Bun, runtime requirements, and the curl wrapper.
 
@@ -302,7 +302,7 @@ environment and can otherwise inspect or recreate default-profile state:
 ```bash
 CLAUDE_CONFIG_DIR=~/.claude-rea claude mcp list
 CLAUDE_CONFIG_DIR=~/.claude-rea npx rea-agents doctor --client claude_code --skill --json
-CLAUDE_CONFIG_DIR=~/.claude-rea npx -y rea-agents@latest setup --client claude_code --dry-run
+CLAUDE_CONFIG_DIR=~/.claude-rea npx -y rea-agents@7.0.0 setup --client claude_code --dry-run
 ```
 
 After reviewing an update plan, rerun that same prefixed setup command without
@@ -328,7 +328,7 @@ try {
   npx rea-agents setup --client claude_code
   claude mcp list
   npx rea-agents doctor --client claude_code --skill --json
-  npx -y rea-agents@latest setup --client claude_code --dry-run
+  npx -y rea-agents@7.0.0 setup --client claude_code --dry-run
   # After reviewing the plan, repeat setup without --dry-run and approve it.
   claude
   # Profile removal, when intended, also belongs inside this selected scope:
@@ -497,7 +497,7 @@ their own status. `open_binary` keeps the refusal described above.
 
 ## Diagnose, update, and remove
 
-`rea doctor --json` is strictly read-only. `rea update` updates only the npm or Bun global installation that owns the running CLI. Source checkouts and package-runner copies must be updated through the mechanism that owns them; a fresh package-runner invocation can use `npx rea-agents@latest` or `bunx rea-agents@latest`. `rea uninstall` removes only REA-owned agent registrations and skill files; `--purge-data` additionally removes REA cache and state paths.
+`rea doctor --json` is strictly read-only. `rea update` updates only the npm or Bun global installation that owns the running CLI. Source checkouts and package-runner copies must be updated through the mechanism that owns them; a fresh package-runner invocation can use `npx rea-agents@7.0.0` or `bunx rea-agents@7.0.0`. `rea uninstall` removes only REA-owned agent registrations and skill files; `--purge-data` additionally removes REA cache and state paths.
 
 ```bash
 rea update
@@ -727,7 +727,7 @@ and the release boundary above. Static JavaScript CLI inspection can proceed
 while MCP is unavailable:
 
 ```bash
-npx -y rea-agents@latest analyze-javascript-application /absolute/path/to/app --json
+npx -y rea-agents@7.0.0 analyze-javascript-application /absolute/path/to/app --json
 ```
 
 It returns the complete Evidence record directly and requires no native engine.
@@ -2319,7 +2319,7 @@ reports a registration of another installation as owned but stale, and setup
 refreshes it with a backup, when its script still resolves to the CLI script that
 an installed `node_modules/rea-agents/package.json` names. When npm has removed
 the npx cache entry that `npx rea-agents setup` saved, doctor reports the
-registration as owned but stale, and `npx rea-agents@latest setup` replaces it
+registration as owned but stale, and `npx rea-agents@7.0.0 setup` replaces it
 with a backup. Other removed installations leave ownership unknown: restore the
 same installation first or manually remove the confirmed REA registration before
 running setup again. A global installation provides a more durable path.
@@ -2334,7 +2334,7 @@ REA cannot validate package acquisition that happens before its entrypoint start
 To request the latest release explicitly, use:
 
 ```bash
-npx rea-agents@latest setup
+npx rea-agents@7.0.0 setup
 ```
 
 REA runs the version npm selects. To update older agent registrations, run the
@@ -2352,7 +2352,7 @@ Setup binds persistent MCP registrations to the installation that performed setu
 Running current setup later migrates recognized legacy package-runner registrations
 through the normal reviewed setup transaction.
 
-With Bun, `bunx rea-agents setup` (or `bunx rea-agents@latest setup`) is the
+With Bun, `bunx rea-agents setup` (or `bunx rea-agents@7.0.0 setup`) is the
 equivalent acquisition entry point. Managed registrations use the selected Bun
 executable and REA entry script directly. Windows registrations likewise use
 absolute runtime and script paths, without a package-runner command shim.
@@ -2374,7 +2374,7 @@ only.
 Running `npm install rea-agents` without `--global` installs the executable only
 in the current project's `node_modules/.bin`; it does not make `rea` available
 on the shell `PATH`. Use the setup command above for the guided setup
-journey, `npx -y rea-agents@latest` for unattended one-off commands, or install globally
+journey, `npx -y rea-agents@7.0.0` for unattended one-off commands, or install globally
 with `npm install --global rea-agents` for a shell-visible `rea` command.
 
 For many concurrent agent sessions, run setup directly from a global installation

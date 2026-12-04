@@ -94,7 +94,7 @@ const NPX_LAUNCHER_LAYOUTS: readonly (readonly string[])[] = [
  * node_modules` when it runs through `npx rea-agents setup`, and a cache
  * prune deletes it. With the package gone there is no manifest to verify, so
  * this deliberately accepts the lexical layout as REA's own: otherwise
- * `npx rea-agents@latest setup` could not repair its own entry. A launcher
+ * `npx rea-agents@7.0.0 setup` could not repair its own entry. A launcher
  * that still exists, or that cannot be checked, is not removed.
  */
 export const removedNpxReaScript = (

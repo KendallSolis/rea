@@ -364,7 +364,7 @@ for (const [runtime, launcher] of [
               command_identity: "owned",
               state: "stale",
               remediation: expect.stringContaining(
-                "npx cache entry that npm has removed. Run npx rea-agents@latest setup",
+                "npx cache entry that npm has removed. Run npx rea-agents@7.0.0 setup",
               ),
             }),
           ]),

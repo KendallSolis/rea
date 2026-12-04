@@ -112,7 +112,7 @@ runner), не изтривайте записа му в кеша. Изтегля
 архив:
 
 ```bash
-npx -y rea-agents@latest analyze-javascript-application /absolute/path/to/app --json
+npx -y rea-agents@7.0.0 analyze-javascript-application /absolute/path/to/app --json
 ```
 
 Резултатът включва модули, импорти, границите на Electron и доказателствата за
@@ -142,7 +142,7 @@ rea update
 Ако използвате `npx`, обновете настройката на агента си с:
 
 ```bash
-npx rea-agents@latest setup
+npx rea-agents@7.0.0 setup
 ```
 
 [Обновяване и деинсталиране](../getting-started/installation.md#diagnose-update-and-remove)
@@ -300,7 +300,7 @@ rea update
 За настройка на агента чрез `npx`:
 
 ```bash
-npx rea-agents@latest setup
+npx rea-agents@7.0.0 setup
 ```
 
 Ако използвате агент, извършете

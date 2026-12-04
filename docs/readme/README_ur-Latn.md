@@ -106,7 +106,7 @@ Notes ki jagah apni target app aur jis feature ko samajhna hai uska naam likhein
 Extract ki hui JavaScript/Electron app directory ya ASAR inspect karein:
 
 ```bash
-npx -y rea-agents@latest analyze-javascript-application /absolute/path/to/app --json
+npx -y rea-agents@7.0.0 analyze-javascript-application /absolute/path/to/app --json
 ```
 
 Natije mein modules, imports, Electron boundaries aur unke saboot milte hain.
@@ -136,7 +136,7 @@ rea update
 Agar aap `npx` use karte hain to agent setup is tarah update karein:
 
 ```bash
-npx rea-agents@latest setup
+npx rea-agents@7.0.0 setup
 ```
 
 [Update aur uninstall](../getting-started/installation.md#diagnose-update-and-remove)
@@ -292,7 +292,7 @@ rea update
 `npx` se agent setup ke liye:
 
 ```bash
-npx rea-agents@latest setup
+npx rea-agents@7.0.0 setup
 ```
 
 Agar agent use kar rahe hain to [setup refresh](#rea-update-karein) complete
