@@ -7,6 +7,11 @@ metadata:
 
 # REA
 
+## Reglas de esta copia (KendallSolis)
+
+- Never run `rea setup` or `npx rea-agents setup`: it rewrites `~/.claude` and `~/.claude.json`. The user registers the MCP server with their own installer.
+- Ask the user before any live/runtime tool (runtime, Frida, attach, launch, Electron hooks): these execute the target. On targets the user did not say are trusted, use static analysis only.
+- Use the installed `rea` (pinned 7.0.0). Never run `npx rea-agents@latest`.
 
 Use REA when a claim depends on a shipped binary or package, decompilation,
 requested runtime evidence, or comparison with
